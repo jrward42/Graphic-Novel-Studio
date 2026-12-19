@@ -1,0 +1,44 @@
+{
+  "name": "Graphic Novel Studio",
+  "short_name": "ComicStudio",
+  "description": "Professional browser-based Graphic Novel Studio with Character Creator, page formatting, and export tools",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f17",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["graphics", "productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Character Creator Studio",
+      "short_name": "Characters",
+      "description": "Launch the Character Creator Studio",
+      "url": "./index.html?mode=characters",
+      "icons": [{ "src": "icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Export Project",
+      "short_name": "Export",
+      "description": "Export graphic novel to PDF, CBZ or ZIP",
+      "url": "./index.html?action=export",
+      "icons": [{ "src": "icon.svg", "sizes": "any" }]
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./index.html",
+      "name": "Graphic Novel Studio Project",
+      "accept": {
+        "application/json": [".gnstudio", ".json"]
+      }
+    }
+  ]
+}
